@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Cap03_ASPNET_Razor_Pages_3196323/1.0.0": {
+        "runtime": {
+          "Cap03_ASPNET_Razor_Pages_3196323.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Cap03_ASPNET_Razor_Pages_3196323/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
